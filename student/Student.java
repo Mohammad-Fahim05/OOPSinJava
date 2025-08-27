@@ -21,7 +21,7 @@ public class Student {
         this.rollNumber = 3;
         this.name = "Unknown";
         this.department = "AI";
-        this.section = 'C';
+        this.section = 'D';
     }
 
     // Methods
